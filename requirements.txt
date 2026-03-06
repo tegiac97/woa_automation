@@ -1,0 +1,10 @@
+# Runtime dependencies
+uiautomator2
+Pillow
+pytesseract
+opencv-python
+numpy
+charset-normalizer
+
+# Build dependency (for standalone exe)
+pyinstaller
